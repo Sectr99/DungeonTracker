@@ -6,7 +6,34 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
-<title>Dungeon Tracker</title>
+<title>Dungeon Tracker – Wandering Monster &amp; Dungeon Turn Tracker for D&amp;D 5e</title>
+<meta name="description" content="Free dungeon crawl tracker for D&amp;D 5e game masters. Advance 10-minute exploration turns, roll wandering monster checks, show the stat block, time torches and split XP. Runs in your browser.">
+<link rel="canonical" href="https://tracker.dungeongadgets.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dungeon Gadgets">
+<meta property="og:title" content="Dungeon Tracker – Wandering Monster &amp; Turn Tracker for D&amp;D 5e">
+<meta property="og:description" content="Advance 10-minute dungeon turns, roll for wandering monsters and get the stat block in front of you. Free, in your browser.">
+<meta property="og:url" content="https://tracker.dungeongadgets.com/">
+<meta property="og:image" content="https://tracker.dungeongadgets.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dungeon Tracker on turn 9: d100 and d20 dice, a Hobgoblin Warband encounter and the turn log">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Dungeon Tracker",
+  "url": "https://tracker.dungeongadgets.com/",
+  "description": "A turn tracker for dungeon crawls in D&D 5e: 10-minute exploration turns, wandering monster checks, stat blocks, a torch timer and XP.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "image": "https://tracker.dungeongadgets.com/og.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "isPartOf": { "@type": "WebSite", "name": "Dungeon Gadgets", "url": "https://dungeongadgets.com/" }
+}
+</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 90,27 90,73 50,96 10,73 10,27' fill='%23f1ece1' stroke='%231a1714' stroke-width='8' stroke-linejoin='round'/%3E%3Cpolygon points='50,24 75,66 25,66' fill='none' stroke='%23a8261b' stroke-width='7' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -156,6 +183,25 @@
     </section>
   </aside>
 </main>
+
+<section class="guide" aria-labelledby="guide-heading">
+  <h2 id="guide-heading">How Dungeon Tracker works</h2>
+  <div class="guide-cols">
+    <div>
+      <h3>Exploration turns</h3>
+      <p>In a dungeon crawl, time passes in 10-minute exploration turns. Press <strong>Advance turn</strong> (or Space) each time the party searches a room, picks a lock or moves on. Six turns make an hour, and a real-time torch timer keeps burning even when the page is closed.</p>
+    </div>
+    <div>
+      <h3>Wandering monster checks</h3>
+      <p>Every turn the tracker rolls the encounter check (d100, d20, d12 or d6 against a threshold you set). When it hits, it rolls the d20 encounter table, rolls the group size and shows the monster's stat block, lore and tactics. The next turn stays locked until you resolve the encounter.</p>
+    </div>
+    <div>
+      <h3>Encounter tables and XP</h3>
+      <p>Pick one of three built-in tables (Shallow, Deep and Abyss) drawn from the SRD 5.1, or upload your own as CSV or JSON. Defeated monsters split their XP across the party using the 5e encounter multipliers, with level-ups tracked to 20.</p>
+    </div>
+  </div>
+  <p class="guide-more">Free, no account, and the session saves in your browser. Part of <a href="https://dungeongadgets.com/">Dungeon Gadgets</a>, with <a href="https://lineage.dungeongadgets.com/">Lineage</a> for family trees and <a href="https://tokenforge.dungeongadgets.com/">Token Forge</a> for VTT tokens.</p>
+</section>
 
 <footer class="site-footer">
   <p class="credit">Created by Sectr99 <span class="dim">· Set in Oswald and Crimson Pro</span></p>

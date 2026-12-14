@@ -250,6 +250,16 @@ code { font: 0.85em ui-monospace, Consolas, monospace; }
 .xp-log li { grid-template-columns: 3.2em 1fr auto; }
 .xp-log .log-xp { font-family: var(--display); font-variant-numeric: tabular-nums; }
 
+/* ── Guide (plain text below the tool) ─────────── */
+.guide { max-width: 1280px; margin: 0 auto; padding: 8px var(--gutter) 40px; }
+.guide h2 { font: 600 16px/1 var(--display); letter-spacing: 0.1em; text-transform: uppercase; padding-bottom: 10px; border-bottom: 3px solid var(--rule); margin-bottom: 20px; }
+.guide h3 { font: 600 14px/1.2 var(--display); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+.guide p { color: var(--ink-2); text-wrap: pretty; }
+.guide-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.guide-more { margin-top: 24px; font-style: italic; }
+.guide a { color: inherit; }
+@media (max-width: 920px) { .guide-cols { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
 /* ── Footer ────────────────────────────────────── */
 .site-footer { max-width: 1280px; margin: 0 auto; padding: 28px var(--gutter) 48px; color: var(--ink-3); font-size: 12px; line-height: 1.55; text-align: center; }
 .site-footer a { color: inherit; }
